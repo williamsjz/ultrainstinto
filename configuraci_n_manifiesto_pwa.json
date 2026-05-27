@@ -1,0 +1,19 @@
+{
+  "name": "Ultra Instinto - Despierta tu Guerrero",
+  "short_name": "UltraInstinto",
+  "description": "App interactiva para entrenar tu cuerpo y forjar tu mente de acero mediante la filosofía estoica y del Ultra Instinto.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#050508",
+  "theme_color": "#050508",
+  "orientation": "portrait",
+  "categories": ["lifestyle", "sports", "health"],
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/599/599506.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
